@@ -54,3 +54,7 @@ Per alcuni esami molto pratici di cui non ci sono appunti (contrassegnati con <s
 |:---:|:---------:|
 |[Linguaggi e Compilatori](../../raw/main/Anno3SecondoSemestre/Linguaggi%20e%20Compilatori/Linguaggi%20e%20Compilatori.pdf)|Formule e Esercizi|
 |[AI Lab](https://github.com/SimoneLid/LordOfTheLine)|Progetto|
+
+## Tesi
+
+[Simulazione e visualizzazione di comunicazioni collettive su ht-sim](https://github.com/SimoneLid/Bsc-Thesis)
